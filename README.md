@@ -86,29 +86,35 @@ flutter run
 - Enter phone
 - Send OTP  
 
+<img width="1905" height="874" alt="signin in" src="https://github.com/user-attachments/assets/208c2ef8-0f80-4d31-8548-be6c52dbce6e" />
+
 
 
 ### 2) Verify OTP
 - Enter 6-digit code
 - Verify  
 
+<img width="1896" height="923" alt="otp" src="https://github.com/user-attachments/assets/b6f0a16e-9564-4f3d-975f-257da4292a65" />
 
 
 ### 3) Home – Upcoming
 - See upcoming appointments
 - Complete, reschedule, or cancel  
 
+<img width="1864" height="857" alt="home screen" src="https://github.com/user-attachments/assets/2cb8fc22-df84-444b-a3fe-059f6426f397" />
 
 
 ### 4) Home – Missed
 - Auto when `now > start` and status in pending or approved
 - Read-only  
 
+<img width="1855" height="831" alt="missed screen" src="https://github.com/user-attachments/assets/f8ef9c99-e64b-42ed-96e4-8122c557523b" />
 
 
 ### 5) Home – Completed
 - Completed history  
 
+<img width="1845" height="841" alt="completed screen" src="https://github.com/user-attachments/assets/cbdc0769-904b-4e48-a6bb-aea8d53920ce" />
 
 
 ### 6) Add Appointment
@@ -116,24 +122,28 @@ flutter run
 - Pick date and time
 - Create  
 
+<img width="1856" height="874" alt="add appointment" src="https://github.com/user-attachments/assets/da2b7b7f-0aad-4b67-acac-627b6c6468d1" />
 
 
 ### 7) Appointment Details
 - View status and time
 - Reschedule or cancel  
 
+<img width="920" height="827" alt="appointment details" src="https://github.com/user-attachments/assets/f7170fa5-eaef-412d-a485-dde569a5f209" />
 
 
 ### 8) Reschedule
 - Pick any free future slot
 - No double-booking  
 
+<img width="581" height="402" alt="reschedule" src="https://github.com/user-attachments/assets/6ee29bac-4d57-4d63-8bba-c28fe337c91e" />
 
 
 ### 9) Doctors List
 - Browse doctors with photos from assets
 - Tap for availability  
 
+<img width="888" height="781" alt="doctors list" src="https://github.com/user-attachments/assets/e1539047-d2e0-4ecc-857f-39fcc5d67eb0" />
 
 
 ### 10) Filters
@@ -141,10 +151,7 @@ flutter run
 - Search by name  
 
 
-
-### 11) Notifications
-- Schedule on create or update
-- Cancel on complete or delete  
+<img width="883" height="806" alt="FILTERS" src="https://github.com/user-attachments/assets/9f9fb72e-0012-453f-805b-d2193f77391f" />
 
 
 
