@@ -86,67 +86,67 @@ flutter run
 - Enter phone
 - Send OTP  
 
-![signin](docs/screenshots/signin.png)
+
 
 ### 2) Verify OTP
 - Enter 6-digit code
 - Verify  
 
-![otp](docs/screenshots/otp.png)
+
 
 ### 3) Home – Upcoming
 - See upcoming appointments
 - Complete, reschedule, or cancel  
 
-![home_upcoming](docs/screenshots/home_upcoming.png)
+
 
 ### 4) Home – Missed
 - Auto when `now > start` and status in pending or approved
 - Read-only  
 
-![home_missed](docs/screenshots/home_missed.png)
+
 
 ### 5) Home – Completed
 - Completed history  
 
-![home_completed](docs/screenshots/home_completed.png)
+
 
 ### 6) Add Appointment
 - Pick doctor
 - Pick date and time
 - Create  
 
-![add_appointment](docs/screenshots/add_appointment.png)
+
 
 ### 7) Appointment Details
 - View status and time
 - Reschedule or cancel  
 
-![appointment_details](docs/screenshots/appointment_details.png)
+
 
 ### 8) Reschedule
 - Pick any free future slot
 - No double-booking  
 
-![reschedule](docs/screenshots/reschedule.png)
+
 
 ### 9) Doctors List
 - Browse doctors with photos from assets
 - Tap for availability  
 
-![doctors_list](docs/screenshots/doctors_list.png)
+
 
 ### 10) Filters
 - Filter by specialty and availability
 - Search by name  
 
-![doctor_filters](docs/screenshots/doctor_filters.png)
+
 
 ### 11) Notifications
 - Schedule on create or update
 - Cancel on complete or delete  
 
-![notification](docs/screenshots/notification.png)
+
 
 ## Data rules
 
